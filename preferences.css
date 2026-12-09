@@ -1,0 +1,105 @@
+.top-right { gap: 8px; }
+.preference {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 32px;
+  padding: 5px 10px;
+  border: 1px solid #d4dfea;
+  border-radius: 9px;
+  background: #fff;
+  color: #304764;
+  font-size: .8125rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.preference:hover { background: #edf4ff; }
+.preference > [aria-hidden] { font-size: 1rem; }
+.import-arrow { font-size: 2rem; color: var(--accent); }
+
+@media (max-width: 690px) {
+  .topbar { flex-wrap: wrap; gap: 7px; }
+  .top-right { margin-left: auto; flex-wrap: wrap; justify-content: flex-end; }
+}
+@media (max-width: 520px) {
+  .toolbar-path { display: none; }
+  .top-right { width: 100%; }
+  .top-right .local-status { margin-right: auto; }
+}
+
+html[data-theme='dark'] {
+  --ink: #edf3ff;
+  --muted: #aebdd3;
+  --line: #34445a;
+  --paper: #131b28;
+  --accent: #9bc5ff;
+  --selection: #293f60;
+  --window-shadow: 0 2px 7px #0004, 0 10px 25px #0003;
+  --stage-warranty: #265dae;
+  --stage-delivery: #3e71b5;
+  --stage-inspection: #a7c8f3;
+  --stage-pending: #343f50;
+  --amber: #ffd17e;
+  --red: #ffa2b2;
+  color-scheme: dark;
+}
+[data-theme='dark'] body { background: radial-gradient(ellipse at 0 0,#212f48,transparent 50%),var(--paper); }
+[data-theme='dark'] .sidebar { background: #1a2435e8; border-color: #3d4c63; box-shadow: var(--window-shadow); }
+[data-theme='dark'] .brand-logo { filter: brightness(0) invert(1); }
+[data-theme='dark'] .workspace { border-color: #3a4d65; background: #26354b; }
+[data-theme='dark'] nav a { color: #c7d6ed; }
+[data-theme='dark'] :is(nav a:hover, nav a.active) { background: #293f60; color: #e5f0ff; }
+[data-theme='dark'] nav a.active { border-color: #486990; }
+[data-theme='dark'] :is(nav a > span:first-child, nav a.active .nav-count, .nav-count, .avatar) { background: #304769; color: #c4dcff; }
+[data-theme='dark'] nav a.active > span:first-child { background: #3c5982; color: #eef5ff; }
+[data-theme='dark'] .topbar { border-color: var(--line); background: #1b2637e8; }
+[data-theme='dark'] .slash { color: #a6bbd5; }
+[data-theme='dark'] .local-status { border-color: #475a74; background: #253348; color: #c7d6ed; }
+[data-theme='dark'] .local-status::before { background: #7bd5ad; }
+[data-theme='dark'] :is(.preference,.secondary,.close,.pages button) { background: #26364d; color: #e3eeff; border-color: #455b77; }
+[data-theme='dark'] :is(.preference,.secondary,.close,.pages button):hover:not(:disabled) { background: #344965; }
+[data-theme='dark'] :is(button.primary,.file-label) { background: #2d60b1; border-color: #5a86cd; color: #fff; }
+[data-theme='dark'] :is(button.primary,.file-label):hover { background: #386fc0; }
+[data-theme='dark'] :is(.stat,.panel,.drawer,.cttt-dialog) { background: #1b2636; border-color: var(--line); }
+[data-theme='dark'] .stat:hover { border-color: #5f82ae; }
+[data-theme='dark'] :is(.stat-label,.panel-title p,.model,.missing,footer,.table-foot,.drawer .eyebrow,.field,.imported-fields dt) { color: var(--muted); }
+[data-theme='dark'] .stat-icon { background: #2b456b; color: #bbd8ff; }
+[data-theme='dark'] .stat.warning .stat-icon { background: #4c3c21; color: #ffdc94; }
+[data-theme='dark'] .stat.danger .stat-icon { background: #513145; color: #ffb3c0; }
+[data-theme='dark'] :is(.panel-title,.cttt-dialog .panel-title,.drawer-header) { background: #202e43; }
+[data-theme='dark'] .distribution-total { border-color: #3b536e; background: #22324a; }
+[data-theme='dark'] .distribution .inspection { color: #15253b; }
+[data-theme='dark'] .distribution .pending { color: #e7eef9; }
+[data-theme='dark'] .distribution-segment { border-right-color: #1e2b3b; }
+[data-theme='dark'] .distribution-segment:is(:hover,[aria-expanded='true']) { box-shadow: inset 0 0 0 2px #ffffffb0; }
+[data-theme='dark'] .distribution-tooltip { background: #23324a; box-shadow: 0 12px 30px #0008; }
+[data-theme='dark'] .tabs { background: #192434; border-color: var(--line); }
+[data-theme='dark'] .tab { color: #c0d2eb; }
+[data-theme='dark'] :is(.tab.on,.tab:hover,.tab span,.pages button.current) { background: #304769; color: #e4f0ff; border-color: #476188; }
+[data-theme='dark'] :is(.filters input,.filters select,.field input,.field select,.field textarea) { background-color: #141f2f; color: var(--ink); border-color: #465772; }
+[data-theme='dark'] :is(.search span,.filters input::placeholder,.field input::placeholder,.field textarea::placeholder) { color: #a8bbd4; }
+[data-theme='dark'] th { background: #233248; color: #c4d6ef; }
+[data-theme='dark'] td { color: #d7e3f3; border-color: #303d51; }
+[data-theme='dark'] .vin { color: #e7effc; }
+[data-theme='dark'] tbody tr:nth-child(even) { background: #202d40; }
+[data-theme='dark'] .table-scroll tbody tr:is(:hover,:focus-visible) { background: #2a405e; }
+[data-theme='dark'] .badge { background: #324259; color: #c9d8ec; }
+[data-theme='dark'] .badge.green { background: #25483f; color: #b1eed8; }
+[data-theme='dark'] .badge.red { background: #512c40; color: #ffbdc6; }
+[data-theme='dark'] .badge.amber { background: #4b3a22; color: #ffe2a7; }
+[data-theme='dark'] .check { color: #84dec0; }
+[data-theme='dark'] .issue-card { background: #1d2a3d; }
+[data-theme='dark'] .issue-card:hover { background: #24354d; border-color: #496689; }
+[data-theme='dark'] .notice { background: #233650; color: #cfdef2; border-color: #405d7e; }
+[data-theme='dark'] .dropzone { background: #192639; border-color: #607fa3; }
+[data-theme='dark'] .error { color: #ffc0ca; }
+[data-theme='dark'] .drawer-footer { background: #223147; }
+[data-theme='dark'] .drawer-overlay, [data-theme='dark'] .cttt-dialog::backdrop { background: #09101db8; }
+[data-theme='dark'] .timeline > div { border-color: #4a5d75; }
+[data-theme='dark'] .timeline > div::before { background: #6e829b; }
+[data-theme='dark'] .timeline > div.done { border-color: #79b9ee; }
+[data-theme='dark'] .timeline > div.done::before { background: #79b9ee; }
+[data-theme='dark'] .vehicle-remove-actions .secondary { border-color: #8a5363; color: #ffc0ca; }
+[data-theme='dark'] .vehicle-remove-actions .secondary:hover { background: #523449; }
+nav[hidden], #export[hidden] { display: none !important; }

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="vi" data-mazda-access="admin">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Mazda PDI/PDS Tracker</title>
+<meta name="description" content="Theo dõi PDI, PDS, đăng ký bảo hành và vấn đề cần lưu ý theo VIN.">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../macos.css">
+<link rel="stylesheet" href="../preferences.css">
+<link rel="icon" type="image/png" href="../assets/mazda-logo.png">
+<script src="../site-language.js"></script>
+<script src="../preferences.js"></script>
+</head>
+<body>
+<aside class="sidebar">
+ <a class="brand" href="#vehicles" aria-label="Mazda PDI/PDS Tracker"><img class="brand-logo" src="../assets/mazda-logo.png" alt=""><span class="brand-name">Mazda PDI/PDS Tracker</span></a>
+ <div class="workspace"><div><span data-i18n="Trung tâm điều hành">Trung tâm điều hành</span><small data-i18n="Quản lý xe mới">Quản lý xe mới</small></div></div>
+ <nav aria-label="Điều hướng chính" data-i18n-aria="Điều hướng chính">
+  <a href="#overview" data-page="overview"><span aria-hidden="true">◫</span><span data-i18n="Tổng quan">Tổng quan</span></a>
+  <a href="#vehicles" data-page="vehicles"><span aria-hidden="true">▤</span><span data-i18n="Danh sách xe">Danh sách xe</span><span class="nav-count" id="navCount"></span></a>
+  <a href="#issues" data-page="issues"><span aria-hidden="true">⚑</span><span data-i18n="Vấn đề cần lưu ý">Vấn đề cần lưu ý</span><span class="nav-count" id="issueCount"></span></a>
+  <a href="#import" data-page="import"><span aria-hidden="true">⇧</span><span data-i18n="Nhập dữ liệu">Nhập dữ liệu</span></a>
+ </nav>
+ <div class="sidebar-bottom"><div class="profile"><span class="avatar">TL</span><div>Trung Lương<small data-i18n="Kỹ thuật dịch vụ">Kỹ thuật dịch vụ</small></div></div></div>
+</aside>
+<div class="shell">
+ <header class="topbar"><span class="toolbar-path"><span data-i18n="Vận hành">Vận hành</span> <span class="slash" aria-hidden="true">›</span> <strong data-i18n="Theo dõi xe mới">Theo dõi xe mới</strong></span><div class="top-right"><span class="local-status" data-i18n="Lưu trên thiết bị">Lưu trên thiết bị</span><button type="button" class="preference" id="themeToggle"><span aria-hidden="true">☾</span><span class="preference-label">Nền tối</span></button><button type="button" class="preference" id="languageToggle">English</button></div></header>
+ <main>
+  <section class="page-heading"><div><h1 id="pageTitle">Danh sách xe</h1><p id="pageDescription"></p></div><button class="primary" id="export">Xuất danh sách</button></section>
+  <section id="stats" class="stats" aria-label="Số liệu tổng hợp" data-i18n-aria="Số liệu tổng hợp"></section>
+  <section id="content"></section>
+  <footer>Mazda PDI/PDS Tracker <span data-i18n="Chưa kết nối DDMS">Chưa kết nối DDMS</span></footer>
+ </main>
+</div>
+<div id="drawerRoot"></div>
+<dialog class="cttt-dialog vehicle-trash" id="vehicleTrash" aria-labelledby="vehicle-trash-title"></dialog>
+<div id="toast" class="toast" role="status"></div>
+<script src="../vendor/xlsx.full.min.js"></script>
+<script src="../vehicle-import.js"></script>
+<script src="../import-page.js"></script>
+<script src="../vehicle-attachments.js"></script>
+<script src="../vehicle-trash.js"></script>
+<script src="../pages-config.js"></script>
+<script src="../shared-data.js"></script>
+<script src="../app.js"></script>
+</body></html>
